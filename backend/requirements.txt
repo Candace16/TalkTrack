@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+celery
+redis
+websockets
+# AI related
+openai
+pyannote.audio==3.1.1
+torchaudio
+langchain
+langchain-openai
+chromadb
+# Export
+reportlab
+markdown
+pytest
+httpx
